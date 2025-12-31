@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#363636"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:text="Horizon Fitness"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#FFD300"
+        android:layout_marginBottom="25dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:padding="18dp"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/exerciseInput"
+            android:hint="Exercise Name (Squat, Bench..)"
+            android:textColor="#000000"
+            android:textColorHint="#7A7A7A"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/weightInput"
+            android:hint="Weight (KG)"
+            android:inputType="number"
+            android:textColor="#000000"
+            android:textColorHint="#7A7A7A"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/saveBtn"
+        android:text="SAVE RECORD"
+        android:backgroundTint="#FFD300"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:layout_marginTop="25dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/goRecords"
+        android:text="VIEW RECORDS"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <Button
+        android:id="@+id/goProgress"
+        android:text="VIEW PROGRESS"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+</LinearLayout>

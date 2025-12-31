@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="25dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#363636">
+
+    <TextView
+        android:text="REGISTER"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#FFD300"
+        android:layout_marginBottom="35dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/regEmail"
+        android:hint="Email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:background="#1A1A1A"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#B4B4B4"/>
+
+    <EditText
+        android:id="@+id/regPassword"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:layout_marginTop="15dp"
+        android:background="#1A1A1A"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#B4B4B4"/>
+
+    <Button
+        android:id="@+id/registerBtn"
+        android:text="CREATE ACCOUNT"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:background="#FFD300"
+        android:textColor="#000000"
+        android:textStyle="bold"/>
+
+</LinearLayout>
